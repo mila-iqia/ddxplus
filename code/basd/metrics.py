@@ -87,7 +87,8 @@ def compute_severity_stats(preds, gt_diff, severity_mask, diff_proba_threshold):
 def kl_trajectory_auc(kl_explore, kl_confirm):
     kl_explore = np.array(kl_explore)
     kl_confirm = np.array(kl_confirm)
-    result = np.trapz(kl_explore, kl_confirm, axis=-1)
+    integrate = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+    result = integrate(kl_explore, kl_confirm, axis=-1)
     return result
 
 def kl_confirm_score(probas, dist, c=1):
