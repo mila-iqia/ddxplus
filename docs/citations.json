@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-01",
+  "updated": "2027-01-01",
   "source": "Semantic Scholar",
-  "totalCitations": 137,
+  "totalCitations": 153,
   "papers": [
     {
       "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
@@ -17,13 +17,13 @@
         "Meng-Meng Ji",
         "Han-Chen Li",
         "Urmish Thakker",
-        "James Zou",
+        "James Y. Zou",
         "K. Olukotun"
       ],
-      "venue": "arXiv.org",
+      "venue": "International Conference on Learning Representations",
       "year": 2025,
       "url": "https://doi.org/10.48550/arXiv.2510.04618",
-      "citationCount": 500,
+      "citationCount": 749,
       "influential": false,
       "key": "2510.04618"
     },
@@ -38,9 +38,27 @@
       "venue": "The Web Conference",
       "year": 2025,
       "url": "https://doi.org/10.1145/3696410.3714782",
-      "citationCount": 217,
+      "citationCount": 252,
       "influential": false,
       "key": "2502.04413"
+    },
+    {
+      "title": "MediQ: Question-Asking LLMs and a Benchmark for Reliable Interactive Clinical Reasoning",
+      "authors": [
+        "S. Li",
+        "Vidhisha Balachandran",
+        "Shang-Bin Feng",
+        "J. Ilgen",
+        "E. Pierson",
+        "Pang Wei Koh",
+        "Yulia Tsvetkov"
+      ],
+      "venue": "Neural Information Processing Systems",
+      "year": 2024,
+      "url": "https://doi.org/10.52202/079017-0908",
+      "citationCount": 288,
+      "influential": false,
+      "key": "2406.00922"
     },
     {
       "title": "On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective",
@@ -62,27 +80,9 @@
       "venue": "IEEE Data Engineering Bulletin",
       "year": 2023,
       "url": "https://doi.org/10.48550/arXiv.2302.12095",
-      "citationCount": 325,
+      "citationCount": 334,
       "influential": false,
       "key": "2302.12095"
-    },
-    {
-      "title": "MediQ: Question-Asking LLMs and a Benchmark for Reliable Interactive Clinical Reasoning",
-      "authors": [
-        "S. Li",
-        "Vidhisha Balachandran",
-        "Shang-Bin Feng",
-        "Jonathan Ilgen",
-        "Emma Pierson",
-        "P. W. Koh",
-        "Yulia Tsvetkov"
-      ],
-      "venue": "Neural Information Processing Systems",
-      "year": 2024,
-      "url": "https://doi.org/10.52202/079017-0908",
-      "citationCount": 234,
-      "influential": false,
-      "key": "2406.00922"
     },
     {
       "title": "Let Me Speak Freely? A Study On The Impact Of Format Restrictions On Large Language Model Performance.",
@@ -97,7 +97,7 @@
       "venue": "Conference on Empirical Methods in Natural Language Processing",
       "year": 2024,
       "url": "https://doi.org/10.48550/arXiv.2408.02442",
-      "citationCount": 142,
+      "citationCount": 196,
       "influential": false,
       "key": "2408.02442"
     },
@@ -116,9 +116,35 @@
       "venue": "npj Digital Medicine",
       "year": 2024,
       "url": "https://doi.org/10.1038/s41746-024-01390-4",
-      "citationCount": 94,
+      "citationCount": 108,
       "influential": false,
       "key": "2408.12547"
+    },
+    {
+      "title": "Llama-3-Meditron: An Open-Weight Suite of Medical LLMs Based on Llama-3.1",
+      "authors": [
+        "Alexandre Sallinen",
+        "Antoni-Joan Solergibert",
+        "Michael R. Zhang",
+        "Guillaume Boy'e",
+        "M. Dupont-Roc",
+        "Xavier Theimer-lienhard",
+        "Etienne Boisson",
+        "Bastien Bernath",
+        "H. Hadhri",
+        "Antoine Tran",
+        "Tahseen Rabbani",
+        "Trevor J. Brokowski",
+        "Tim G. J. Rudner",
+        "M. Hartley",
+        "Gen Li"
+      ],
+      "venue": "",
+      "year": null,
+      "url": "https://www.semanticscholar.org/paper/1788e12ea7f52586adeb3fc18ae260e3442d14bd",
+      "citationCount": 29,
+      "influential": false,
+      "key": "1788e12ea7f52586adeb3fc18ae260e3442d14bd"
     },
     {
       "title": "RareBench: Can LLMs Serve as Rare Diseases Specialists?",
@@ -133,7 +159,7 @@
       "venue": "Knowledge Discovery and Data Mining",
       "year": 2024,
       "url": "https://doi.org/10.1145/3637528.3671576",
-      "citationCount": 87,
+      "citationCount": 98,
       "influential": false,
       "key": "2402.06341"
     },
@@ -151,65 +177,60 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2024,
       "url": "https://doi.org/10.48550/arXiv.2407.13301",
-      "citationCount": 78,
+      "citationCount": 86,
       "influential": false,
       "key": "2407.13301"
     },
     {
-      "title": "Llama-3-Meditron: An Open-Weight Suite of Medical LLMs Based on Llama-3.1",
-      "authors": [
-        "Alexandre Sallinen",
-        "Antoni-Joan Solergibert",
-        "Michael R. Zhang",
-        "G. Boy'e",
-        "Maud Dupont-Roc",
-        "Xavier Theimer-lienhard",
-        "Etienne Boisson",
-        "Bastien Bernath",
-        "Hichem Hadhri",
-        "Antoine Tran",
-        "Tahseen Rabbani",
-        "Trevor J. Brokowski",
-        "Tim G. J. Rudner",
-        "Mary-Anne Hartley",
-        "Gen Li"
-      ],
-      "venue": "",
-      "year": null,
-      "url": "https://www.semanticscholar.org/paper/1788e12ea7f52586adeb3fc18ae260e3442d14bd",
-      "citationCount": 26,
-      "influential": false,
-      "key": "1788e12ea7f52586adeb3fc18ae260e3442d14bd"
-    },
-    {
       "title": "Automating expert-level medical reasoning evaluation of large language models",
       "authors": [
-        "Shuang Zhou",
-        "Wenya Xie",
+        "S. Zhou",
+        "Wen-Ya Xie",
         "Jiaxi Li",
         "Zai-Fu Zhan",
         "Mei-Jia Song",
         "Han Yang",
         "Cheyenna M. Espinoza",
-        "Lindsay Welton",
+        "Lindsay L. Welton",
         "X. Mai",
         "Yanwei Jin",
-        "Zidu Xu",
+        "Zi-Du Xu",
         "Yuen-Hei Chung",
         "Yiyun Xing",
         "Meng-Han Tsai",
-        "Emma Schaffer",
+        "E. Schaffer",
         "Yu-Cheng Shi",
         "Ning-Hao Liu",
-        "Zirui Liu",
+        "Zi-Rui Liu",
         "Rui Zhang"
       ],
       "venue": "npj Digital Medicine",
       "year": 2025,
       "url": "https://doi.org/10.1038/s41746-025-02208-7",
-      "citationCount": 49,
+      "citationCount": 66,
       "influential": false,
       "key": "2507.07988"
+    },
+    {
+      "title": "Aligning LLMs to Ask Good Questions A Case Study in Clinical Reasoning",
+      "authors": [
+        "Stella Li",
+        "J. Mun",
+        "Faeze Brahman",
+        "Pedram Hosseini",
+        "Bryceton G. Thomas",
+        "Jessica M. Sin",
+        "Bing Ren",
+        "J. Ilgen",
+        "Y. Tsvetkov",
+        "Maarten Sap"
+      ],
+      "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arXiv.2502.14860",
+      "citationCount": 55,
+      "influential": false,
+      "key": "2502.14860"
     },
     {
       "title": "StreamBench: Towards Benchmarking Continuous Improvement of Language Agents",
@@ -223,9 +244,32 @@
       "venue": "Neural Information Processing Systems",
       "year": 2024,
       "url": "https://doi.org/10.48550/arXiv.2406.08747",
-      "citationCount": 56,
+      "citationCount": 70,
       "influential": false,
       "key": "2406.08747"
+    },
+    {
+      "title": "Med-PRM: Medical Reasoning Models with Stepwise, Guideline-verified Process Rewards",
+      "authors": [
+        "Jaehoon Yun",
+        "Jiwoong Sohn",
+        "Jungwoo Park",
+        "Hyunjae Kim",
+        "Xiangru Tang",
+        "Daniel Shao",
+        "Yonghoe Koo",
+        "Min-Hyeok Ko",
+        "Qing-Yu Chen",
+        "M. Gerstein",
+        "M. Moor",
+        "Jaewoo Kang"
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arXiv.2506.11474",
+      "citationCount": 52,
+      "influential": false,
+      "key": "2506.11474"
     },
     {
       "title": "MEDDxAgent: A Unified Modular Agent Framework for Explainable Automatic Differential Diagnosis",
@@ -240,38 +284,15 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2025,
       "url": "https://doi.org/10.48550/arXiv.2502.19175",
-      "citationCount": 38,
+      "citationCount": 50,
       "influential": false,
       "key": "2502.19175"
-    },
-    {
-      "title": "Med-PRM: Medical Reasoning Models with Stepwise, Guideline-verified Process Rewards",
-      "authors": [
-        "Jaehoon Yun",
-        "Jiwoong Sohn",
-        "Jungwoo Park",
-        "Hyunjae Kim",
-        "Xiangru Tang",
-        "Yanjun Shao",
-        "Yonghoe Koo",
-        "Minhyeok Ko",
-        "Qing-Yu Chen",
-        "Mark Gerstein",
-        "M. Moor",
-        "Jaewoo Kang"
-      ],
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arXiv.2506.11474",
-      "citationCount": 36,
-      "influential": false,
-      "key": "2506.11474"
     },
     {
       "title": "LLM-empowered Chatbots for Psychiatrist and Patient Simulation: Application and Evaluation",
       "authors": [
         "Siyuan Chen",
-        "Mengyue Wu",
+        "Meng-Yue Wu",
         "Ke Zhu",
         "Kunyao Lan",
         "Zhiling Zhang",
@@ -280,7 +301,7 @@
       "venue": "arXiv.org",
       "year": 2023,
       "url": "https://doi.org/10.48550/arXiv.2305.13614",
-      "citationCount": 77,
+      "citationCount": 85,
       "influential": false,
       "key": "2305.13614"
     },
@@ -298,7 +319,7 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2024,
       "url": "https://doi.org/10.48550/arXiv.2406.01394",
-      "citationCount": 51,
+      "citationCount": 54,
       "influential": false,
       "key": "2406.01394"
     },
@@ -316,7 +337,7 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2026,
       "url": "https://doi.org/10.48550/arXiv.2601.02695",
-      "citationCount": 18,
+      "citationCount": 26,
       "influential": false,
       "key": "2601.02695"
     },
@@ -326,9 +347,9 @@
         "Yun-Fei Xie",
         "Jun-Cheng Wu",
         "Hao-Qin Tu",
-        "Siwei Yang",
+        "Si-Wei Yang",
         "Bingchen Zhao",
-        "Yongshuo Zong",
+        "Yong-Shuo Zong",
         "Qiao Jin",
         "Ci-Hang Xie",
         "Yu-Yin Zhou"
@@ -341,10 +362,26 @@
       "key": "2409.15277"
     },
     {
+      "title": "MediTOD: An English Dialogue Dataset for Medical History Taking with Comprehensive Annotations",
+      "authors": [
+        "V. V. Saley",
+        "Goonjan Saha",
+        "Rocktim Jyoti Das",
+        "Dinesh Raghu",
+        "Mausam"
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arXiv.2410.14204",
+      "citationCount": 38,
+      "influential": false,
+      "key": "2410.14204"
+    },
+    {
       "title": "Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications",
       "authors": [
         "Zhe Chen",
-        "Yusheng Liao",
+        "Yu-Sheng Liao",
         "Shu-Yang Jiang",
         "Pingjie Wang",
         "Yi-Qiu Guo",
@@ -354,30 +391,23 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2025,
       "url": "https://doi.org/10.48550/arXiv.2501.02460",
-      "citationCount": 26,
+      "citationCount": 28,
       "influential": false,
       "key": "2501.02460"
     },
     {
-      "title": "ALFA: Aligning LLMs to Ask Good Questions A Case Study in Clinical Reasoning",
+      "title": "Large Language Models Perform Diagnostic Reasoning",
       "authors": [
-        "S. Li",
-        "Ji-Min Mun",
-        "Faeze Brahman",
-        "Pedram Hosseini",
-        "Bryceton G. Thomas",
-        "Jessica M. Sin",
-        "Bing Ren",
-        "Jonathan Ilgen",
-        "Y. Tsvetkov",
-        "Maarten Sap"
+        "Cheng-Kuang Wu",
+        "Wei-Lin Chen",
+        "Hsin-Hsi Chen"
       ],
-      "venue": "",
-      "year": 2025,
-      "url": "https://arxiv.org/abs/2502.14860",
-      "citationCount": 29,
+      "venue": "Tiny Papers @ ICLR",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arXiv.2307.08922",
+      "citationCount": 41,
       "influential": false,
-      "key": "2502.14860"
+      "key": "2307.08922"
     },
     {
       "title": "Assessing Adversarial Robustness of Large Language Models: An Empirical Study",
@@ -390,81 +420,16 @@
       "venue": "arXiv.org",
       "year": 2024,
       "url": "https://doi.org/10.48550/arXiv.2405.02764",
-      "citationCount": 41,
+      "citationCount": 42,
       "influential": false,
       "key": "2405.02764"
-    },
-    {
-      "title": "MediTOD: An English Dialogue Dataset for Medical History Taking with Comprehensive Annotations",
-      "authors": [
-        "Vishal Vivek Saley",
-        "Goonjan Saha",
-        "Rocktim Jyoti Das",
-        "Dinesh Raghu",
-        "Mausam"
-      ],
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "year": 2024,
-      "url": "https://doi.org/10.48550/arXiv.2410.14204",
-      "citationCount": 33,
-      "influential": false,
-      "key": "2410.14204"
-    },
-    {
-      "title": "Large Language Models Perform Diagnostic Reasoning",
-      "authors": [
-        "Cheng-Kuang Wu",
-        "Wei-Lin Chen",
-        "Hsin-Hsi Chen"
-      ],
-      "venue": "Tiny Papers @ ICLR",
-      "year": 2023,
-      "url": "https://doi.org/10.48550/arXiv.2307.08922",
-      "citationCount": 39,
-      "influential": false,
-      "key": "2307.08922"
-    },
-    {
-      "title": "Explainable differential diagnosis with dual-inference large language models",
-      "authors": [
-        "Shuang Zhou",
-        "Mingquan Lin",
-        "Si-Rui Ding",
-        "Jiashuo Wang",
-        "Canyu Chen",
-        "Genevieve B. Melton",
-        "James Zou",
-        "Rui Zhang"
-      ],
-      "venue": "npj Health Systems",
-      "year": 2025,
-      "url": "https://doi.org/10.1038/s44401-025-00015-6",
-      "citationCount": 26,
-      "influential": false,
-      "key": "10.1038/s44401-025-00015-6"
-    },
-    {
-      "title": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions",
-      "authors": [
-        "Mourad Gridach",
-        "J. Nanavati",
-        "Khaldoun Zine El Abidine",
-        "C. Yacoubian",
-        "C. Mack"
-      ],
-      "venue": "ACM Computing Surveys",
-      "year": 2026,
-      "url": "https://doi.org/10.1145/3809164",
-      "citationCount": 13,
-      "influential": false,
-      "key": "10.1145/3809164"
     },
     {
       "title": "Follow-up Question Generation For Enhanced Patient-Provider Conversations",
       "authors": [
         "Joseph Gatto",
-        "P. Seegmiller",
-        "Timothy E. Burdick",
+        "Parker Seegmiller",
+        "T. Burdick",
         "Inas S. Khayal",
         "Sarah DeLozier",
         "S. Preum"
@@ -472,9 +437,28 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2025,
       "url": "https://doi.org/10.48550/arXiv.2503.17509",
-      "citationCount": 18,
+      "citationCount": 20,
       "influential": false,
       "key": "2503.17509"
+    },
+    {
+      "title": "Explainable differential diagnosis with dual-inference large language models",
+      "authors": [
+        "S. Zhou",
+        "Mingquan Lin",
+        "Si-Rui Ding",
+        "Jia-Shuo Wang",
+        "Canyu Chen",
+        "G. Melton",
+        "James Zou",
+        "Rui Zhang"
+      ],
+      "venue": "npj Health Systems",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s44401-025-00015-6",
+      "citationCount": 27,
+      "influential": false,
+      "key": "10.1038/s44401-025-00015-6"
     },
     {
       "title": "TABLET: Learning From Instructions For Tabular Data",
@@ -485,7 +469,7 @@
       "venue": "arXiv.org",
       "year": 2023,
       "url": "https://doi.org/10.48550/arXiv.2304.13188",
-      "citationCount": 39,
+      "citationCount": 40,
       "influential": false,
       "key": "2304.13188"
     },
@@ -514,9 +498,25 @@
       "venue": "",
       "year": 2024,
       "url": "https://arxiv.org/abs/2411.13547",
-      "citationCount": 28,
+      "citationCount": 30,
       "influential": false,
       "key": "2411.13547"
+    },
+    {
+      "title": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions",
+      "authors": [
+        "Mourad Gridach",
+        "J. Nanavati",
+        "Khaldoun Zine El Abidine",
+        "C. Yacoubian",
+        "C. Mack"
+      ],
+      "venue": "ACM Computing Surveys",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3809164",
+      "citationCount": 17,
+      "influential": false,
+      "key": "10.1145/3809164"
     },
     {
       "title": "Strong Reasoning Isn't Enough: Evaluating Evidence Elicitation in Interactive Diagnosis",
@@ -528,7 +528,7 @@
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2026,
       "url": "https://doi.org/10.48550/arXiv.2601.19773",
-      "citationCount": 7,
+      "citationCount": 10,
       "influential": false,
       "key": "2601.19773"
     },
@@ -536,45 +536,16 @@
       "title": "MedEinst: Benchmarking the Einstellung Effect in Medical LLMs through Counterfactual Differential Diagnosis",
       "authors": [
         "Wen-Ting Chen",
-        "Zhongrui Zhu",
-        "Guolin Huang",
-        "Wen-Xuan Wang"
+        "Guo-Lin Huang",
+        "Wen-Xuan Wang",
+        "Zhongrui Zhu"
       ],
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": 2026,
       "url": "https://doi.org/10.48550/arXiv.2601.06636",
-      "citationCount": 7,
+      "citationCount": 10,
       "influential": false,
       "key": "2601.06636"
-    },
-    {
-      "title": "A benchmark for evaluating diagnostic questioning efficiency of LLMs in patient conversations",
-      "authors": [
-        "Mai Werthaim",
-        "M. Kimhi",
-        "Alexander Apartsin",
-        "Y. Aperstein"
-      ],
-      "venue": "Scientific Reports",
-      "year": 2026,
-      "url": "https://doi.org/10.1038/s41598-026-37022-y",
-      "citationCount": 9,
-      "influential": false,
-      "key": "10.1038/s41598-026-37022-y"
-    },
-    {
-      "title": "Fill In The Gaps: Model Calibration and Generalization with Synthetic Data",
-      "authors": [
-        "Yang Ba",
-        "M. Mancenido",
-        "Rong Pan"
-      ],
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "year": 2024,
-      "url": "https://doi.org/10.48550/arXiv.2410.10864",
-      "citationCount": 14,
-      "influential": false,
-      "key": "2410.10864"
     },
     {
       "title": "Multi-Agent Medical Decision Consensus Matrix System: An Intelligent Collaborative Framework for Oncology MDT Consultations",
@@ -582,12 +553,12 @@
         "Xudong Han",
         "Xiang Gao",
         "Xiaoyi Qu",
-        "Zhenyu Yu"
+        "Zhen-Yu Yu"
       ],
       "venue": "arXiv.org",
       "year": 2025,
       "url": "https://doi.org/10.48550/arXiv.2512.14321",
-      "citationCount": 15,
+      "citationCount": 20,
       "influential": false,
       "key": "2512.14321"
     },
@@ -600,9 +571,52 @@
       "venue": "eLife",
       "year": 2024,
       "url": "https://doi.org/10.7554/eLife.106187",
-      "citationCount": 18,
+      "citationCount": 24,
       "influential": false,
       "key": "2412.15748"
+    },
+    {
+      "title": "Fill In The Gaps: Model Calibration and Generalization with Synthetic Data",
+      "authors": [
+        "Yang Ba",
+        "M. Mancenido",
+        "Rong Pan"
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arXiv.2410.10864",
+      "citationCount": 15,
+      "influential": false,
+      "key": "2410.10864"
+    },
+    {
+      "title": "UniComp: A Unified Evaluation of Large Language Model Compression via Pruning, Quantization and Distillation",
+      "authors": [
+        "Jonathan von Rad",
+        "Yong Cao",
+        "Andreas Geiger"
+      ],
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arXiv.2602.09130",
+      "citationCount": 8,
+      "influential": false,
+      "key": "2602.09130"
+    },
+    {
+      "title": "A benchmark for evaluating diagnostic questioning efficiency of LLMs in patient conversations",
+      "authors": [
+        "Mai Werthaim",
+        "Maya Kimhi",
+        "Alexander Apartsin",
+        "Y. Aperstein"
+      ],
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s41598-026-37022-y",
+      "citationCount": 12,
+      "influential": false,
+      "key": "10.1038/s41598-026-37022-y"
     },
     {
       "title": "Towards Trustworthy Automatic Diagnosis Systems by Emulating Doctors' Reasoning with Deep Reinforcement Learning",
@@ -612,61 +626,14 @@
         "Julien Martel",
         "Zhi Wen",
         "Ga\u00e9tan Marceau-Caron",
-        "J. Ghosn"
+        "Joumana Ghosn"
       ],
       "venue": "Neural Information Processing Systems",
       "year": 2022,
       "url": "https://doi.org/10.48550/arXiv.2210.07198",
-      "citationCount": 14,
+      "citationCount": 15,
       "influential": false,
       "key": "2210.07198"
-    },
-    {
-      "title": "Thinking Before Constraining: A Unified Decoding Framework for Large Language Models",
-      "authors": [
-        "Ngoc-Hieu Nguyen",
-        "Alonso Silva",
-        "Laith Zumot",
-        "L. Tupikina",
-        "Armen Aghasaryan",
-        "Mehwish Alam"
-      ],
-      "venue": "arXiv.org",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arXiv.2601.07525",
-      "citationCount": 7,
-      "influential": false,
-      "key": "2601.07525"
-    },
-    {
-      "title": "DoctorRAG: Medical RAG Fusing Knowledge with Patient Analogy through Textual Gradients",
-      "authors": [
-        "Yuxing Lu",
-        "Gecheng Fu",
-        "Wei Wu",
-        "Xu-Kai Zhao",
-        "Yee-Goi Sin",
-        "Jin-Zhuo Wang"
-      ],
-      "venue": "arXiv.org",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arXiv.2505.19538",
-      "citationCount": 11,
-      "influential": false,
-      "key": "2505.19538"
-    },
-    {
-      "title": "Adjust for Trust: Mitigating Trust-Induced Inappropriate Reliance on AI Assistance",
-      "authors": [
-        "Tejas Srinivasan",
-        "Jesse Thomason"
-      ],
-      "venue": "International Conference on Intelligent User Interfaces",
-      "year": 2025,
-      "url": "https://doi.org/10.1145/3742413.3789136",
-      "citationCount": 11,
-      "influential": false,
-      "key": "2502.13321"
     },
     {
       "title": "Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth",
@@ -678,45 +645,74 @@
       "venue": "arXiv.org",
       "year": 2026,
       "url": "https://doi.org/10.48550/arXiv.2605.25052",
-      "citationCount": 6,
+      "citationCount": 11,
       "influential": false,
       "key": "2605.25052"
     },
     {
-      "title": "Reaching Beyond the Mode: RL for Distributional Reasoning in Language Models",
+      "title": "Adjust for Trust: Mitigating Trust-Induced Inappropriate Reliance on AI Assistance",
       "authors": [
-        "Isha Puri",
-        "Mehul Damani",
-        "Idan Shenfeld",
-        "M. Ghassemi",
-        "Jacob Andreas",
-        "Yoon Kim"
+        "Tejas Srinivasan",
+        "Jesse Thomason"
       ],
-      "venue": "arXiv.org",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arXiv.2603.24844",
-      "citationCount": 6,
+      "venue": "International Conference on Intelligent User Interfaces",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3742413.3789136",
+      "citationCount": 14,
       "influential": false,
-      "key": "2603.24844"
+      "key": "2502.13321"
     },
     {
-      "title": "Small Agent Group is the Future of Digital Health",
+      "title": "Inflated Excellence or True Performance? Rethinking Medical Diagnostic Benchmarks with Dynamic Evaluation",
       "authors": [
-        "Yu-Qiao Meng",
-        "Luo-Xi Tang",
-        "Da-Zheng Zhang",
-        "Rafael Brens",
-        "Elvys J. Romero",
-        "Nancy Guo",
-        "Safa ElKefi",
-        "Zhao-Han Xi"
+        "Xiang-Xu Zhang",
+        "Lei Li",
+        "Yan Zhou",
+        "Xiao Zhou",
+        "Ying-Ying Zhang",
+        "Xian Wu"
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arXiv.2510.09275",
+      "citationCount": 7,
+      "influential": false,
+      "key": "2510.09275"
+    },
+    {
+      "title": "PediaBench: a comprehensive Chinese pediatric dataset for benchmarking large language models",
+      "authors": [
+        "Qian Zhang",
+        "Pan-Feng Chen",
+        "Li Feng",
+        "Shu-Yu Liu",
+        "Jia-Lin Li",
+        "Heng Zhao",
+        "Mei Chen",
+        "Hui Li",
+        "Yan-Hao Wang"
+      ],
+      "venue": "Frontiers of Computer Science",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s11704-025-41345-w",
+      "citationCount": 8,
+      "influential": false,
+      "key": "2412.06287"
+    },
+    {
+      "title": "Human-AI Collaborative Uncertainty Quantification",
+      "authors": [
+        "Sima Noorani",
+        "Shayan Kiyani",
+        "George Pappas",
+        "H. Hassani"
       ],
       "venue": "arXiv.org",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arXiv.2602.08013",
-      "citationCount": 6,
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arXiv.2510.23476",
+      "citationCount": 12,
       "influential": false,
-      "key": "2602.08013"
+      "key": "2510.23476"
     }
   ]
 }
